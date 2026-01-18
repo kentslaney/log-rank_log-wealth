@@ -1,3 +1,5 @@
+# log-rank_log-wealth
+![logrank_logwealth](log_rank_log_wealth_plot.png)
 https://economics.princeton.edu/working-papers/top-wealth-in-americia-new-estimates-under-heterogenous-returns/#
 ```
 Use matplotlib to plot log(rank) vs log(dollars) for the data in @file:logrank_logwealth.png
